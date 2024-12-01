@@ -1,1 +1,1 @@
-![TUDENGIMIIL_logo](https://github.com/user-attachments/assets/a4c7ecaa-45a5-4d11-bc67-79ac7b2ef8f7)
+<img width="240" alt="image" src="https://github.com/user-attachments/assets/e9a7ea31-b675-41b1-88dc-1c125474c6de">
