@@ -1,1 +1,1 @@
-Welcome to the veebilehe-projekt wiki!
+Tere tulemast veebilehe projekti nimega TudengiMIIL  wikisse!
