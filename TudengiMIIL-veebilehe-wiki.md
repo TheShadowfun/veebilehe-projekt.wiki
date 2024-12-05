@@ -14,6 +14,7 @@ Autorid on tahtnud luua võimalikult minimalislikku UI'd, et veebileht täidaks 
 2. Magustoidu leht
 3. Snäki leht
 
-
+### Veebilehe põhileht, demonstreerimaks minimalistlikku disaini:
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/3bce68ac-f401-4d88-b35f-eb51fbe1473d">
 
 
